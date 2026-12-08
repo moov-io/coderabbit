@@ -77,7 +77,7 @@ reviews:
       instructions: |-
         The OpenAPI spec is the HTTP contract. Flag breaking changes to paths, schemas, and status codes.
         After spec changes, clients should be regenerated with the repo's openapi-generator helper, not edited by hand.
-    - path: "**/.github/workflows/**.{yml,yaml}"
+    - path: "**/.github/workflows/**"
       instructions: |-
         Pin third-party GitHub Actions by commit SHA.
         Prefer a reusable workflow from moov-io/.github over a copied job definition.
