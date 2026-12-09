@@ -1,8 +1,8 @@
 # yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
 #
 # Org-wide CodeRabbit defaults for moov-io.
-# CodeRabbit loads this file for every repository that has no config of its own
-# when an identical copy lives in moov-io/coderabbit (see README).
+# Edit this file only in moov-io/coderabbit.
+# CodeRabbit loads this file for every repository in the org that has no config of its own (see README).
 language: en-US
 early_access: false
 tone_instructions: >-
@@ -45,7 +45,7 @@ reviews:
     - path: "**/*.go"
       instructions: |-
         Follow Go Code Review Comments and the style of adjacent files.
-        New .go files need the same Apache 2.0 license header as a neighbor.
+        New .go files need the same license header as neighboring files (Apache 2.0 in most repos).
         Do not import github.com/moovfinancial/*.
         Reuse github.com/moov-io/base instead of reinventing time, HTTP, or strftime helpers.
         Wrap errors with fmt.Errorf("...: %w", err). Do not discard errors. Do not panic in library code.
@@ -97,7 +97,6 @@ reviews:
     drafts: false
     auto_incremental_review: true
     base_branches:
-      - "^main$"
       - "^release/.*$"
     ignore_usernames:
       - "dependabot[bot]"
@@ -113,11 +112,11 @@ reviews:
       enabled: false
   pre_merge_checks:
     title:
-      mode: off
+      mode: "off"
     description:
-      mode: off
+      mode: "off"
     issue_assessment:
-      mode: off
+      mode: "off"
   tools:
     languagetool:
       enabled: false
