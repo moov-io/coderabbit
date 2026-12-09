@@ -96,8 +96,6 @@ reviews:
     enabled: true
     drafts: false
     auto_incremental_review: true
-    base_branches:
-      - "^release/.*$"
     ignore_usernames:
       - "dependabot[bot]"
       - "renovate[bot]"
